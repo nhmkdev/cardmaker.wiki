@@ -53,4 +53,4 @@ if (null != undoAction)
 }
 ```
 
-I would show you the `Ctrl+y` redo code but that's million dollar a secret.
+I would show you the `Ctrl+y` redo code but that's a million dollar a secret.
