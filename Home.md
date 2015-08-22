@@ -1,3 +1,6 @@
-Welcome to the cardmaker wiki!
+# Welcome to the CardMaker wiki!
 
-Well that's it for now.
+The wiki is divided into 2 sections:
+
+* [CardMaker Users Section](wiki/users)(Working with the application)
+* [Developers Section](wiki/developers)
