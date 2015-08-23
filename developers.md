@@ -27,14 +27,14 @@ Some of the methods have a lot to do and no one to share that logic with. Deck.P
 
 There are a number of major components to the application. The sections below provide insight into how they work.
 
-* [Forms](developers-forms)
-* [Undo Redo](developers-undo-redo)
-* [Deck](developers-deck)
-* [Rendering](developers-rendering)
-* [Import](developers-import)
-* [Export](developers-export)
-* [XML / Project Data Structures](developers-xml)
-* [Support](developers-support)
+* [Forms](developers/developers-forms)
+* [Undo Redo](developers/developers-undo-redo)
+* [Deck](developers/developers-deck)
+* [Rendering](developers/developers-rendering)
+* [Import](developers/developers-import)
+* [Export](developers/developers-export)
+* [XML / Project Data Structures](developers/developers-xml)
+* [Support](developers/developers-support)
 
 ## Wish / TODO List
 
