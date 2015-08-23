@@ -54,7 +54,7 @@ For reference here is the CSV row again:
 
 These dividers are Elements with the type set to Shape.
 
-There Definition is `#rect;0;-;-#`
+Their Definition is `#rect;0;-;-#`
 
 ***
 
