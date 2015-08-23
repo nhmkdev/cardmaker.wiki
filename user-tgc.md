@@ -2,8 +2,8 @@
 
 ## General
 
-This guide covers working with (The Game Crafter)[https://www.thegamecrafter.com/] and more specifically
-working with their templates: (Game Crafter Printed Components)[https://www.thegamecrafter.com/publish/products]
+This guide covers working with [The Game Crafter](https://www.thegamecrafter.com/) and more specifically
+working with their templates: [Game Crafter Printed Components](https://www.thegamecrafter.com/publish/products)
 
 ## Download the Template
 
