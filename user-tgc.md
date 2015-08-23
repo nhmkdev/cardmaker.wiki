@@ -5,6 +5,8 @@
 This guide covers working with [The Game Crafter](https://www.thegamecrafter.com/) and more specifically
 working with their templates: [Game Crafter Printed Components](https://www.thegamecrafter.com/publish/products)
 
+This guide assumes a basic level of knowledge of the CardMaker application.
+
 ## Download the Template
 
 This is a no brainer. Download the PNG template from the Game Crafter web site.
@@ -30,5 +32,5 @@ Element are 0. Now you can toggle the Template by double-clicking the Element in
 In most recent experience The Game Crafter would not recognize your cards as the correct size if they are rotated.
 
 In the Project window you can righ-click the Layout and select Configure Layout Export... In the settings dialog
-you can configure the desired rotation (clockwise) on export. Now you can produce files oriented the way
+you can configure the desired rotation (clockwise) on export. Now you can export files oriented the way
 The Game Crafter will recognize.
