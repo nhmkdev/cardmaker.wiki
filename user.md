@@ -25,6 +25,7 @@ for sharing/printing 300DPI will also work fine and give you fine quality output
 You will need to calculate the width and height based in the size and DPI.
 
 Pixel width = (width of card in inches) x DPI
+
 Pixel height = (height of card in inches) x DPI
 
 #### Poker Card Example
@@ -34,6 +35,7 @@ Poker cards are 2.5" wide and 3.5" high.
 So with a DPI of 300:
 
 750 = 2.5 x 300
+
 1050 = 3.5 x 300
 
 Good Luck!
