@@ -24,7 +24,7 @@ make the Element render as desired. You will find the details of each type used 
 
 [[readme_sample_layout_graphic.png]]
 
-This is probably the simplest of all the Elements. It has a type of Graphic It has the following Definition: `@[image]` (translated result is `che.png`)
+This is probably the simplest of all the Elements. The Element marked `A` above has a type of Graphic. It has the following Definition: `@[image]` (translated result is `che.png`)
 
 ***
 
