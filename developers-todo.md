@@ -4,6 +4,7 @@ This is just a small set of items (more to come!).
 
 ## TODO
 
+* So much cleanup and commenting... so much!
 * Remove Printing and the Preview Window
 
 ## Wishlist
