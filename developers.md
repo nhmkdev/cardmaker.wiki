@@ -35,10 +35,3 @@ There are a number of major components to the application. The sections below pr
 * [Export](developers-export)
 * [XML / Project Data Structures](developers-xml)
 * [Support](developers-support)
-
-## Wish / TODO List
-
-* MDICanvas that not only renders rotated element borders (the easy part) but allows the user to manipulate the edges as expected (like Photoshop)
-* Proper support for Multiple Languages
-* Command Line Export (could be nice)
-* Printing (fix it or obliterate it)
