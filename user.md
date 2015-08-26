@@ -11,6 +11,7 @@ I recommend reading through the [Tutorials](https://www.nhmk.com/cardmakertutori
 ## Tutorials
 
 This section is a work in progress as I port the tutorials over from the other site.
+* [CardMaker Basics](user-basic)
 * [Basic Deck](user-basic-deck)
 
 ## What should my Layout size be?!
