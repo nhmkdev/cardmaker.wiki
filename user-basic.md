@@ -1,7 +1,5 @@
 # User Guides - Working with the Application
 
-(work in progress)
-
 This is a crash course tutorial on the basic functionality of the application.
 
 ## Start
