@@ -8,6 +8,11 @@ I recommend reading through the [Tutorials](https://www.nhmk.com/cardmakertutori
 * Generate files for use with [The Game Crafter](https://www.thegamecrafter.com/): [CardMaker Game Crafter Guide](user-tgc)
 * [Create cards with non-English characters](user-utf8)
 
+## Tutorials
+
+This section is a work in progress as I port the tutorials over from the other site.
+* [Basic Deck](user-basic-deck)
+
 ## What should my Layout size be?!
 
 This is a common issue users face when creating a new layout.
