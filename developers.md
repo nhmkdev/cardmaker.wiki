@@ -29,6 +29,7 @@ There are a number of major components to the application. The sections below pr
 
 * [Forms](developers-forms)
 * [Undo Redo](developers-undo-redo)
+* [Events](developers-events)
 * [Deck](developers-deck)
 * [Rendering](developers-rendering)
 * [Import](developers-import)
