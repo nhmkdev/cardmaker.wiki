@@ -4,7 +4,7 @@ I recommend reading through the [Tutorials](https://www.nhmk.com/cardmakertutori
 
 ## I want to...
 
-* Create a Layout for a given size (example a poker card) - see below!
+* Create a Layout for a given size (example a poker card) - [see below](#what-should-my-layout-size-be)!
 * Generate files for use with [The Game Crafter](https://www.thegamecrafter.com/): [CardMaker Game Crafter Guide](user-tgc)
 * [Create cards with non-English characters](user-utf8)
 
