@@ -60,6 +60,6 @@ There is a shortcut to adding a reference to a column to the Definition field. Y
 
 [[user-references-basic_06.png]]
 
-# Referencing other references
+# Column References
 
 "What if I want to do crazy things like reference other columns in the reference file?" Go right ahead. You can define the value in a row to be **@[another column name]**. Be sure to read about reference defines too!
