@@ -38,27 +38,27 @@ The key is the use of the @[column name] define value.
 
 Define: **@[item]**
 
-[[references_basic_02.png]]
+[[user-references-basic_02.png]]
 
 Define: **@[item] - $@[cost]**
 
-[[references_basic_03.png]]
+[[user-references-basic_03.png]]
 
 ### Row 2
 
 Define: **@[item]**
 
-[[references_basic_04.png]]
+[[user-references-basic_04.png]]
 
 Define: **@[item] - $@[cost]**
 
-[[references_basic_05.png]]
+[[user-references-basic_05.png]]
 
 # Helper
 
 There is a shortcut to adding a reference to a column to the Definition field. You can right-click on a value in the row preview as seen in the image below:
 
-[[references_basic_06.png]]
+[[user-references-basic_06.png]]
 
 # Referencing other references
 
