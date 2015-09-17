@@ -42,13 +42,13 @@ Define: **@[item]**
 
 Define: **@[item] - $@[cost]**
 
-[[user-references-basic_03.png]]
+[[user-references-basic_04.png]]
 
 ### Row 2
 
 Define: **@[item]**
 
-[[user-references-basic_04.png]]
+[[user-references-basic_03.png]]
 
 Define: **@[item] - $@[cost]**
 
