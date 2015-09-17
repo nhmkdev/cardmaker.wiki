@@ -6,7 +6,7 @@ This guide covers the creation and usage of defines. They are not very complex s
 
 # What is a define
 
-A define is a value that is available across your entire reference. Usually anything referenced with @[column name] must exist in the current row of your reference.
+A define is a value that is available across your entire reference. Usually anything referenced with **@[column name]** must exist in the current row of your reference.
 
 With a define you can create values that can be referenced independent of the row. Maybe there are a number of constant values in your game that you want to easily tweak across multiple cards...
 
@@ -14,9 +14,10 @@ This functionality is best used to save you a lot of trouble when working with F
 
 # Creating a Defines file
 
-Creating a defines file is fairly easy. Name it the same as your reference file with _defines appended to the name -- Example:
-Reference File: data.csv
-Define File: data_defines.csv
+Creating a defines file is fairly easy. Name it the same as your reference file with **_defines** appended to the name -- Example:
+
+* Reference File: data.csv
+* Define File: data_defines.csv
 
 The file should be located in the same folder as your reference file.
 
@@ -24,8 +25,8 @@ The file should be located in the same folder as your reference file.
 
 The content of the define file (also a CSV like the reference) is as follows:
 
-Column 1: Define Name
-Column 2: Define Value
+* Column 1: Define Name
+* Column 2: Define Value
 
 ## Nested Defines
 
@@ -43,7 +44,7 @@ That is just about all there is to defines. You can use them just like a referen
 
 | Define | Value |
 | ------ | ----- |
-| factionImg | <img=images\faction_empire.bmp;.90;0;3> |
+| factionImg | ``<img=images\faction_empire.bmp;.90;0;3>`` |
 
 With this you can easily reference the icon in any FormattedText element with just **@[factionImg]**. If you reference **factionImg** in multiple places you can tweak its configuration in just a single spot.
 
@@ -60,7 +61,7 @@ Sometimes you need to repeat extensive information/instructions. Centralizing th
 
 | Define | Value |
 | ------ | ----- |
-| factionImg | <img=@[image];.90;0;3> |
+| factionImg | ``<img=@[image];.90;0;3>`` |
 
 Remember that values are processed based on the defines combined with the current row of your reference file. You can create a hybrid define that can pull from the reference as indicated in the above sample. The **image** column would need to exist somewhere in your reference.
 
