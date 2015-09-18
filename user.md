@@ -22,17 +22,17 @@ This section is a work in progress as I port the tutorials over from the other s
 * [References Basic](user-references-basic)
 * [References Defines](user-references-defines)
 * [References Overrides](user-references-overrides)
-* Working without a Reference
-* Data Referencing with Parameters
+* [References - Working without a Reference](user-references-without)
+* [References - Data Referencing with Parameters](user-references-parameters)
 
-### Elements (coming soon)
+### Elements
 
-* Definition Variables and Logic
+* [Elements - Definition Variables and Logic](user-elements-variables-logic)
 
 #### FormattedText
 
-* Basic Font Manipulation
-* Inline Images
+* [FormattedText - Basic Font Manipulation](user-formattedtext-basic)
+* [FormattedText - Inline Images](user-formattedtext-inline-images)
 
 
 ## What should my Layout size be?!
