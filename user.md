@@ -17,7 +17,7 @@ This section is a work in progress as I port the tutorials over from the other s
 * [CardMaker Basics](user-basic)
 * [Basic Deck](user-basic-deck)
 
-### References (coming soon)
+### References
 
 * [References Basic](user-references-basic)
 * [References Defines](user-references-defines)
