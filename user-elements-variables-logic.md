@@ -1,8 +1,8 @@
-# User Guides - References - Defines
+# User Guides - Elements- Definition Variables and Logic
 
 # General
 
-This guide covers the transtion variables and logic you can use in a Definition. There is a lot of duplication from the manual. 
+This guide covers the translation variables and logic you can use in a Definition. There is a lot of duplication from the manual. 
 Translation variables are specially formatted blocks of text that are translated before rendering to display something else (much like a reference to a column).
 
 # Logic / Functions
@@ -25,18 +25,27 @@ This will translate as follows: x + (current card index * y) with left padded 0'
 ### Examples
 
 ``##1;1;0#`` -- Just a basic counter starting at card index 1
+
 Card 1 Result: ``1``
+
 Card 33 Result: ``33``
+
 Card 100 Result: ``100``
 
 ``##5;1;3#`` -- Counter starting at 5, with left padding.
+
 Card 1 Result: ``005``
+
 Card 33 Result: ``037``
+
 Card 100 Result: ``104``
 
 ``##2;2;0#`` -- Counter starting at 2, and adding 2 per card index.
+
 Card 1 Result: ``2``
+
 Card 33 Result: ``66``
+
 Card 100 Result: ``200``
 
 ## If Statement (see the manual for more details)
@@ -52,9 +61,10 @@ OR
 This will translate based on the success/failure of the logic statement. There are a number of possible logical operators detailed in the manual.
 
 ### Examples
-#(if 1 == 1 then good news!)# Result: good news!
 
-#(if 1 == 2 then bad news!)# Result: ```` (There is no result because 1 does not equal 2.)
+``#(if 1 == 1 then good news!)#`` Result: ``good news!``
+
+``#(if 1 == 2 then bad news!)#`` Result: (There is no result because 1 does not equal 2.)
 
 ``++#(if 1 == 2 then bad news!)#++`` Result: ``++++``
 
@@ -64,11 +74,15 @@ The logical statement will result in nothing but the existing text wrapped aroun
 
 ``++#(if 1 == then bad news! else good news!)#++`` Result: ``++good news!++``
 
-This logical statement is comparing 1 to an empty string. As they are not equal this will fail to the else value.
+This logical statement is comparing 1 to an empty string. As they are not equal this will fail to the else value. The ``#empty`` (empty string) functionality can make this a little easier to read:
 
-Note: If the comparison or results contain the key words: else or then you might run into trouble. Yikes!
+``++#(if 1 == #empty then bad news! else good news!)#++``
+
+### Notes
+
+If the comparison or results contain the key words: ``else`` or ``then`` you might run into trouble. Yikes!
 If you need to do something that really requires that kind of output I recommend investigating the
-override:[Element name]:variable as a way to override the Definition value of the Element.
+override functionality overriding the ``variable``.
 
 ## If Statement (grouped)
 
@@ -86,20 +100,19 @@ This is a reasonably complex statement to use and is only recommended if you rea
 
 ### Examples
 
-#(if [1;2] == [5;2;6] then good news! else bad news!)# Result: good news!
+``#(if [1;2] == [5;2;6] then good news! else bad news!)#`` Result: ``good news!``
 
-#(if [1;2] == [5;6;7] then good news! else bad news!)# Result: bad news!
+``#(if [1;2] == [5;6;7] then good news! else bad news!)#`` Result: ``bad news!``
 
-++#(if [1;2] == [5;6;7] then good news!)#++ Result: ++++
+``++#(if [1;2] == [5;6;7] then good news!)#++`` Result: ``++++``
 
 ## Switch Statement (grouped)
-
 
 ### Format 
 
 ``#(switch;key;keytocheck1;value1(unbounded repeat: ;keytoCheck;value))#``
 
-This will translate to the value associated when the key matches a keytocheck.
+This will translate to the value associated when the key matches a **keytocheck** value.
 
 ### Notes
 
@@ -112,6 +125,7 @@ This will translate to the value associated when the key matches a keytocheck.
 ``#(switch;2;1;good news!;2;bad news!)#`` Result: ``bad news!``
 
 ``++#(switch;54;1;good news!;2;bad news!)#++`` Result: ``++#(switch;54;1;good news!;2;bad news!)#++``
-Unlike the if statements the result of a unfound item is the raw text (might be something to consider changing in the application!).
 
-``#(switch;3;1;good news!;2;bad news!;#default;confused!)# Result: ``confused!``
+Unlike the if statements the result of an nonexistent item is the raw text (might be something to consider changing in the application!).
+
+``#(switch;3;1;good news!;2;bad news!;#default;confused!)#`` Result: ``confused!``
