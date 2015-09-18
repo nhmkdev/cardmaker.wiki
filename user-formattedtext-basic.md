@@ -8,12 +8,7 @@ This guide covers the use of FormattedText element to adjust the font inline. If
 
 Normally when you use a Text/FormattedText element you set the style in the Element Control window. With FormattedText inline tags you can switch the style any time you want.
 
-Bold: **Sample**
-Italic: Sample
-Strikeout: Sample
-Underline: Sample
-Font Size (see image below)
-Font Color (see image below)
+See the image below for a number of sample tags in use:
 
 [[user-formattedtext-basic_01.png]]
 
@@ -23,9 +18,10 @@ Note: It is critical to set the Line Spacing value in the Element Control window
 
 ## Mixing Tags
 
-Additionally you can stack the tags. So you can make a whole section of a string bold and then underline a keyword in it:
-``<b>This is a bold string with the word <u>underline</u> underlined!</b>``
+Additionally you can stack the tags. So you can make a whole section of a string bold and then strikeout a keyword in it:
 
-The result would be: **This is a bold string with the word underline underlined!**
+``<b>This is a bold string with the word <s>strikeout</s> with a line through it!</b>``
+
+The result would be: **This is a bold string with the word ~~strikeout~~ with a line through it!**
 
 Be careful to keep track of your tags and close them as necessary. All of the font tags indicated in this tutorial require a closing tag to remove the style from the stack.
