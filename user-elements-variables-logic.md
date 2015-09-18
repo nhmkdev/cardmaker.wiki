@@ -116,7 +116,7 @@ This will translate to the value associated when the key matches a **keytocheck*
 
 ### Notes
 
-* Optionally you may specify #default to indicate that if nothing passes to use the value specified with default.
+Optionally you may specify #default to indicate that if nothing passes to use the value specified with default.
 
 ### Examples
 
