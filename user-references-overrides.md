@@ -10,6 +10,7 @@ This allows you to control Element settings on a card by card basis.
 # Setup
 
 Overrides are reasonably easy to setup. They require the use of a spcial column name format:
+
 ``override:[element name]:[element value]``
 
 1. Element Name is the name of your given Element in your Project Layout
@@ -27,19 +28,19 @@ Layout Setup in CardMaker (Note: I am skipping the setup of the Element location
 
 [[user-references-overrides_02.png]]
 
-Row 1 of the CSV Rendered to the Canvas window:
+### Card 1 of the CSV Rendered
 
 [[user-references-overrides_03.png]]
 
 There are no override values set on this row so everything is normal.
 
-Row 2 of the CSV Rendered to the Canvas window:
+### Card 2 of the CSV Rendered
 
 [[user-references-overrides_04.png]]
 
 There are no override values set on this row so everything is normal.
 
-Row 3 of the CSV Rendered to the Canvas window:
+### Card 3 of the CSV Rendered
 
 [[user-references-overrides_05.png]]
 
@@ -47,11 +48,11 @@ In this row the **descriptionText** has the y value overriden.
 No matter what is done with the Element the y value will always be the override value. 
 Note that the border for the **descriptionText** Element is left in the normal location.
 
-Row 4 of the CSV Rendered to the Canvas window:
+### Card 4 of the CSV Rendered
 
 [[user-references-overrides_06.png]]
 
-In this row the descriptionText has the y value overriden (as it was in the previous row). 
-Additionally the enabled state of the costText Element is set to FALSE causing it to not be rendered at all.
+In this row the **descriptionText** has the y value overriden (as it was in the previous row). 
+Additionally the enabled state of the **costText** Element is set to FALSE causing it to not be rendered at all.
 
 The CardMaker manual covers all the Element fields and how to override them.
