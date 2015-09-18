@@ -1,4 +1,4 @@
-# User Guides - References - Defines
+# User Guides - FormattedText - Inline Images
 
 # General
 
