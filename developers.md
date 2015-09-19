@@ -16,8 +16,7 @@ when reading the code.
 
 ### Singletons
 
-There are plenty of singletons in the application. To simplify access across the MDI Forms each main form has singleton
-access through the Instance property. There are others such as the core Logger and WaitDialog.
+There are plenty of singletons in the application. The original implementation used Singleton forms. The latest source code was restructured to use Singleton managers to centralize event handling and make the overall functionality a bit clearer. There are others such as the core Logger and WaitDialog.
 
 ### Method Length
 
