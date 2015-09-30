@@ -2,7 +2,7 @@
 
 ## Proposal
 
-This is the proposed design for supporting JavaScript for `Definition` values.
+This is the proposed design for supporting JavaScript for `Definition` values and reference values.
 This functionality would be an alternative to the existing scripting functionality.
 
 ## General Information
