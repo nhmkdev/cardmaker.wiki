@@ -10,7 +10,7 @@ This functionality would be an alternative to the existing scripting functionali
 Key points:
 
 * ClearScript will be used to execute the JavaScript
-* **Incept** is the name given to the original scripting system used by CardMaker
+* **Incept** is the name given to the original scripting system used by CardMaker (made this up just now)
 * JavaScript and Incept will co-exist
 
 ## Disallow Mixing of Scripting Types
