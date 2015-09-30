@@ -38,10 +38,6 @@ This is the main control form for Layout settings. This also controls which card
 
 A very basic list of log messages.
 
-### MDIPreview
-
-A dialog that shows the current card in a scaled form.
-
 ### MDIProject
 
 A TreeView containing all the Layouts and their associated references.
