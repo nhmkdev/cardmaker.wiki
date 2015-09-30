@@ -24,18 +24,21 @@ have to set it each time they create a new project.
 The `Definition` value will be a script intended to be executed without the creation of a
 JavaScript function. The last executed line determines the final output value. There is no need to return.
 
-Examples:
-``
+### Example 1
+
+```javascript
 'hello world'
-``
+```
 
 **Result** `hello world`
 
-``
+### Example 2
+
+```javascript
 x = 20;
 if(x > 15) 'wow';
 if(x > 25) 'great';
-``
+```
 
 **Result** `wow`
 
@@ -63,7 +66,7 @@ A reference value can itself be a fully defined function with or without paramet
 
 #### Replacements (TBD)
 
-The standard replacements are applied to the resulting `definition`. variable.
+Likely the standard replacements like newlines etc.
 
 ## Usage
 
@@ -86,21 +89,21 @@ The `Definition` required for the name reference is `name`
 ### Functional reference
 
 Current row values:
+
 | Reference | Value |
 |---------- | ----- |
 | name | William |
-| color | function(){ if(name == 'William') return 'red'; } |
+| color | `function(){ if(name == 'William') return 'red'; }` |
 
 The `Definition` required for the color reference is `color()`
 
 Internally CardMaker would generate a script that looks like the following.
 
-``
+```javascript
 name = 'William';
-color = function(){ if (name == 'Willam') return 'red'; }
-
-color()
-``
+color = function(){ if (name == 'William') return 'red'; }
+color();
+```
 
 #### Detecting a function used as a variable
 
@@ -114,15 +117,16 @@ a log message should indicate this.
 assigned from references. This is necessary because the value pulled from the reference
 is always assumed to be a string.
 
-Current row values:
+Example:
+
 | Reference | Value |
 |---------- | ----- |
 | points | 45 |
-| color | function(){ if(parseInt(points) > 30) return 'awesome'; } |
+| color | `function(){ if(parseInt(points) > 30) return 'awesome'; }` |
 
 ## UI Changes
 
 ### Multiline Definition
 
 The application has always had a no-multiline `Definition` field to avoid confusing users. When a project
-is in JavaScript mode the `Definition` control will allow multiline input.
+is in JavaScript mode the `Definition` control should allow multiline input.
