@@ -77,6 +77,12 @@ Use the up/down arrow keys in the Layout Control field named **Card** to cycle t
 
 ***
 
+# Updating Your Reference Data
+
+If you make changes to the Data Reference associated with a `Layout` and want to reload it in CardMaker press the **F9** key or select **Reload References** from the **Layout** menu.
+
+# Notes
+
 Remember that every row in the CSV represents a card definition. The columns make up the available variables when populating the Definition of an Element. Every layout in your project may reference a different CSV file.
 
 You can disable the Element border drawing by pressing F4 or selecting the option under the View menu - **Draw Element Borders**
