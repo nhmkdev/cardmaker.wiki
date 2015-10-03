@@ -77,7 +77,7 @@ Use the up/down arrow keys in the Layout Control field named **Card** to cycle t
 
 ***
 
-# Updating Your Reference Data
+## Updating Your Reference Data
 
 If you make changes to the Data Reference associated with a `Layout` and want to reload it in CardMaker press the **F9** key or select **Reload References** from the **Layout** menu.
 
