@@ -1,7 +1,5 @@
 # User Guides Section
 
-I recommend reading through the [Tutorials](https://www.nhmk.com/cardmakertutorials/).
-
 ## I want to...
 
 * Create a Layout for a given size (example a poker card) - [see below](#what-should-my-layout-size-be)!
