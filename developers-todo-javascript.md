@@ -102,8 +102,16 @@ Internally CardMaker would generate a script that looks like the following.
 ```javascript
 name = 'William';
 color = function(){ if (name == 'William') return 'red'; }
-color();
+color()
 ```
+
+### Complex Reference
+
+A complex reference is one that combines
+
+#### Reference Value Escape Sequence
+
+`~` is used as a special case to avoid Excel/Calc breaking entries that start with a single quote (`'`). Normally Excel/Calc would interpret these as special characters and potentially trash the value specified by the user. By entering a `~` as the first character before a single quote Calc/Excel leave the value as-is. CardMaker will detect and remove the `~` if it is the first character and immediately followed by a single quote.
 
 #### Detecting a function used as a variable
 
