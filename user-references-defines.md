@@ -21,6 +21,15 @@ Creating a defines file is fairly easy. Name it the same as your reference file 
 
 The file should be located in the same folder as your reference file.
 
+## Project wide Defines file
+
+You can also create defines that will be available across your entire project (in every layout). 
+
+* Project File: sample_project.cmp
+* Define File: sample_project_defines.csv
+
+The file should be located in the same folder as your project file.
+
 ## Define Contents
 
 The content of the define file (also a CSV like the reference) is as follows:
