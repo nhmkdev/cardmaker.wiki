@@ -11,7 +11,7 @@ This guide assumes a basic level of knowledge of the CardMaker application.
 
 **Critical Note:** This only applies to version [1.0.0.1-A4](https://github.com/nhmkdev/cardmaker/releases/tag/v.1.0.0.1-unstable.v.a4) or later. If you are using an older version please see the instructions outside of this section below.
 
-[Download the Game Crafter templates for CardMaker](https://raw.githubusercontent.com/wiki/nhmkdev/cardmaker/CardMaker_TGC_Templates.zip)
+[Download The Game Crafter templates for CardMaker](https://raw.githubusercontent.com/wiki/nhmkdev/cardmaker/CardMaker_TGC_Templates.zip)
 
 Unzip the contents of the file into the **templates** folder where your CardMaker.exe resides. You may have to create the folder.
 
