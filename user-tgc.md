@@ -7,6 +7,16 @@ working with their templates: [Game Crafter Printed Components](https://www.theg
 
 This guide assumes a basic level of knowledge of the CardMaker application.
 
+## Game Crafter Templates for Card Maker
+
+**Critical Note:** This only applies to version [1.0.0.1-A4](https://github.com/nhmkdev/cardmaker/releases/tag/v.1.0.0.1-unstable.v.a4) or later. If you are using an older version please see the instructions outside of this section below.
+
+[Download the Game Crafter templates for CardMaker](https://raw.githubusercontent.com/wiki/nhmkdev/cardmaker/CardMaker_TGC_Templates.zip)
+
+Unzip the contents of the file into the **templates** folder where your CardMaker.exe resides. You may have to create the folder.
+
+Under templates you should see a folder called **tgc_templates** and over a hundred TGC(card type).xml files. When you right-click the Layouts node in the Project window you can select the template you need to create a new layout. There is always an Element with the TGC template image to help you with laying out your content. Be sure to disable the element before exporting!
+
 ## Download the Template
 
 This is a no brainer. Download the PNG template from the Game Crafter web site.
