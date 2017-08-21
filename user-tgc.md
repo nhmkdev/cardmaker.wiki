@@ -39,8 +39,8 @@ Element are 0. Now you can toggle the Template by double-clicking the Element in
 
 ## Rotated Layouts
 
-In most recent experience The Game Crafter would not recognize your cards as the correct size if they are rotated.
+In my most recent experience The Game Crafter would not recognize your cards as the correct size if they are rotated.
 
 In the Project window you can righ-click the Layout and select Configure Layout Export... In the settings dialog
-you can configure the desired rotation (clockwise) on export. Now you can export files oriented the way
+you can configure the desired rotation (90/-90) on export. Now you can export files oriented the way
 The Game Crafter will recognize.
