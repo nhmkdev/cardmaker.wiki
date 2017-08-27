@@ -17,6 +17,8 @@ Unzip the contents of the file into the **templates** folder where your CardMake
 
 Under templates you should see a folder called **tgc_templates** and over a hundred TGC(card type).xml files. When you right-click the Layouts node in the Project window you can select the template you need to create a new layout. There is always an Element with the TGC template image to help you with laying out your content. Be sure to disable the element before exporting!
 
+There are rotated versions of each template (when the width and height are not the same). This can be useful if you are making poker cards that will be horizontal. Be sure to read the instructions on how to configure the front and back for your cards on The Game Crafter help site! The front and back may need a different orientation.
+
 ## Pre 1.0.0.1-A4 Instructions
 
 ### Download the Template
