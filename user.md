@@ -33,6 +33,8 @@ This section is a work in progress (your feedback helps!).
 * [FormattedText - Basic Font Manipulation](user-formattedtext-basic)
 * [FormattedText - Inline Images](user-formattedtext-inline-images)
 
+### Exporting
+* [Exporting - PDF](user-export-pdf) (this is coming soon, hopefully)
 
 ## What should my Layout size be?!
 
