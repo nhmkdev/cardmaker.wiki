@@ -39,7 +39,7 @@ Basically the steps are as follows:
 1. (in CardMaker) User is shown the Google Credentials prompt and selects Browse To URL
 2. This request hits a php page (cardmaker_oauth2_v2_request.php) on my site that forwards the browser to Google
 3. The user has to authorize CardMaker to access Google Spreadsheets (Google webpage)
-4. Google then forwards the browser to my site on a landing page (https://www.nhmk.com/cardmaker_oauth2_v2_callback.php) that processes the navigation (and fragment data) and presents a token 
+4. Google then forwards the browser to my site on a landing page (cardmaker_oauth2_v2_callback.php) that processes the navigation (and fragment data) and presents a token 
 5. The token has to be copied back into CardMaker for use when accessing Spreadsheets
 
 This is the best alternative to embedding the private key in the application (terrible idea, open source or not) OR
