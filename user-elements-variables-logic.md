@@ -78,6 +78,10 @@ This logical statement is comparing 1 to an empty string. As they are not equal 
 
 ``++#(if 1 == #empty then bad news! else good news!)#++``
 
+If this were the definition of a Text element it would display the value from the @[skill] reference. If that reference value is 15 then the opacity of the element will be set to 50. This uses the inline override functionality.
+
+``@[skill]#(if @[skill] == 15 then $[opacity:50])#``
+
 ### Notes
 
 If the comparison or results contain the key words: ``else`` or ``then`` you might run into trouble. Yikes!
