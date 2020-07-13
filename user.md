@@ -4,6 +4,7 @@
 
 * Create a Layout for a given size (example a poker card) - [see below](#what-should-my-layout-size-be)!
 * Generate files for use with [The Game Crafter](https://www.thegamecrafter.com/): [CardMaker Game Crafter Guide](user-tgc)
+* Export cards for use with [Tabletop Simulator](https://www.tabletopsimulator.com/) - See [Users Tabletop Simulator](users-tabletop-simulator)
 * [Create cards with non-English characters](user-utf8)
 
 ## Tutorials
