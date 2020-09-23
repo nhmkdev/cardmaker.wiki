@@ -6,6 +6,7 @@
 * Generate files for use with [The Game Crafter](https://www.thegamecrafter.com/): [CardMaker Game Crafter Guide](user-tgc)
 * Export cards for use with [Tabletop Simulator](https://www.tabletopsimulator.com/) - See [Users Tabletop Simulator](user-tabletop-simulator)
 * [Create cards with non-English characters](user-utf8)
+* [Run CardMaker with Linux](user-linux)
 
 ## Tutorials
 
