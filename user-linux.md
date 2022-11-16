@@ -7,6 +7,7 @@ If you plan to run CardMaker with a Linux based operating system you will need t
 Install Mono:
 ```
 sudo apt-get install mono-complete
+sudo apt-get install libcanberra-gtk-module
 ```
 
 Then run `mono CardMaker_Mono.exe` to launch the application.
