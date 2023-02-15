@@ -103,6 +103,6 @@ replace all instances of `{1}` in the string. The resulting logic determines wha
 A good question is "why is the background not just a Shape element?" The reason is that to do so would require an override value,
 which unfortunately is static. I want the background color to be based on the `skill1` or `skill2` reference column, a dynamic value.
 
-##### Update (0.99.2.0 or later)
+##### Update (0.99.2.0+)
 
-In version 0.99.2.0 (when released) override values will be able to perform the same translation as the **Definion** field allowing an override to be dynamic (and thus use the color determined by the skills). This will allow the color rectangles to be Shape elements instead of FormattedText.
+In version 0.99.2.0 (and later) override values will be able to perform the same translation as the **Definion** field allowing an override to be dynamic (and thus use the color determined by the skills). This will allow the color rectangles to be Shape elements instead of FormattedText.
