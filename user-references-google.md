@@ -26,7 +26,7 @@ This section assumes you do not have an existing Google Spreadsheet. If you alre
    1. Use a Google Spreadsheet named `[project name without extension]` with a sheet called `defines`
       1. Right-click `Layouts` and select `Project Settings...`
       1. Verify the `Default Define Reference Type` is set to `Google` and the override field is blank/empty.
-      1. Create a new Google Spreadsheet named `My New Game` with a sheet named `defines`
+      1. Create a new Google Spreadsheet named `[project name without extension]` with a sheet named `defines` -- Example: `My New Game`
    1. Use a Google Spreadsheet named whatever you want with a sheet called `defines`
       1. Right-click `Layouts` and select `Project Settings...`
       1. Verify the `Default Define Reference Type` is set to `Google`
