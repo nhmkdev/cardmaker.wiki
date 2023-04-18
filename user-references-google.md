@@ -14,9 +14,23 @@ This section assumes you do not have an existing Google Spreadsheet. If you alre
 
 4. You should use your default browser to log into Google. If you do not CardMaker will attempt to prompt you for authorization in the default browser, potentially forcing you to log in again.
 
-# CardMaker Setup
+# CardMaker Project Setup
 
-1. If you are using defines I highly recommend configuring the **Google Project define spreadsheet override** in the Project Settings dialog (found in by right-clicking **Layouts** in the **Project** window and selecting **Project Settings...**). This will configure the entire project to pull defines from the Spreadsheet you specify. If you do not do this the application will attempt to seek the **defines** sheet from a Google Spreadsheet matching the name of your project file (dropping the extension). I also recommend setting **Default Define Reference Type** to Google. This way if you make a layout without a reference you will still get the defines from your **defines** sheet.
+1. Launch CardMaker and create/load a project. For the examples below assume the project file name is `My New Game.cmp`
+
+1. *(optional)* Global (Project-wide) defines can be be connected to the project a number of different ways. 
+   1. Use a local defines file.
+      1. Right-click `Layouts` and select `Project Settings...`
+      1. Verify the `Default Define Reference Type` is set to `CSV` and the override field is blank/empty.
+      1. [[Create a defines CSV file|user-references-defines]] and save it with the file name `[project name without extension]_defines.csv` -- Example: `My New Game_defines.csv`
+   1. Use a Google Spreadsheet named `[project name without extension]` with a sheet called `defines`
+      1. Right-click `Layouts` and select `Project Settings...`
+      1. Verify the `Default Define Reference Type` is set to `Google` and the override field is blank/empty.
+      1. Create a new Google Spreadsheet named `My New Game` with a sheet named `defines`
+   1. Use a Google Spreadsheet named whatever you want with a sheet called `defines`
+      1. Right-click `Layouts` and select `Project Settings...`
+      1. Verify the `Default Define Reference Type` is set to `Google`
+      1. Use the `...` button next to the override field and select the Google Spreadsheet containing the `defines` sheet.
 
 2. Save your project. If you haven't already, please do so. The application wants you to have a project file!
 
