@@ -86,3 +86,8 @@ If you make changes to the Data Reference associated with a `Layout` and want to
 Remember that every row in the CSV represents a card definition. The columns make up the available variables when populating the Definition of an Element. Every layout in your project may reference a different CSV file.
 
 You can disable the Element border drawing by pressing F4 or selecting the option under the View menu - **Draw Element Borders**
+
+Are you having issues with graphic elements showing images? Be sure the element type is set to **Graphic**. Another reason an image may not load is that the images are loaded relative to where your project file is located. You can specify the full path to an image or specify the relative path.
+* Full Path: `C:\Users\MyUser\Desktop\CardMaker\Sample\images\biohazard.png`
+* Relative Path: `images\biohazard.png` (relative to the project `.cmp file)
+* No Path: `biohazard.png` (relative, same folder as the project `.cmp file)
