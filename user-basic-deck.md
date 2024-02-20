@@ -89,5 +89,5 @@ You can disable the Element border drawing by pressing F4 or selecting the optio
 
 Are you having issues with graphic elements showing images? Be sure the element type is set to **Graphic**. Another reason an image may not load is that the images are loaded relative to where your project file is located. You can specify the full path to an image or specify the relative path.
 * Full Path: `C:\Users\MyUser\Desktop\CardMaker\Sample\images\biohazard.png`
-* Relative Path: `images\biohazard.png` (relative to the project `.cmp` file)
-* No Path: `biohazard.png` (relative, same folder as the project `.cmp` file)
+* Relative Path: `images\biohazard.png` (relative to the project `.cmp` file, image should be in a subfolder called `images`)
+* No Path: `biohazard.png` (relative, same folder as the project `.cmp` file, image should be in the same folder as the `.cmp`)
