@@ -38,6 +38,10 @@ This section is a work in progress (your feedback helps!).
 ### Exporting
 * [Exporting - PDF](user-export-pdf)
 
+### Learning More
+
+See the `Card_Maker.pdf` (manual) included with every [release](https://github.com/nhmkdev/cardmaker/releases) for much more information.
+
 ## What should my Layout size be?!
 
 This is a common issue users face when creating a new layout.
